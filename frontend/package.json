@@ -15,7 +15,7 @@
     "markdown-it": "^14.0.0",
     "mermaid": "^12.2.0",
     "vue": "^3.4.0",
-    "vue-i18n": "^9.14.5"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.3",
